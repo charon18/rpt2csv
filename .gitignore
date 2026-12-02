@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+Thumbs.db
+
+# 转换产物与样例数据由 make_sample.py 现场生成，不进仓库
+*.csv
+samples/*.rpt
+
+# 给 AI 的提示词是本机工作文档（含代理/环境信息），不进仓库
+PROMPT*.md
